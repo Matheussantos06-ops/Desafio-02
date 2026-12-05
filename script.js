@@ -2,6 +2,9 @@ const formulario = document.getElementById('formulario');
 const telefone = document.getElementById('telefone');
 const erroTelefone = document.getElementById('erro-telefone');
 
+const email = document.getElementById('email');
+const erroEmail = document.getElementById('erro-email');
+
 formulario.addEventListener("submit", function (evento) {
     evento.preventDefault();
     const telefoneLimpo = telefone.value.replace(/\D/g, "");
@@ -12,5 +15,13 @@ formulario.addEventListener("submit", function (evento) {
 } else {
     erroTelefone.textContent = "";
 }
+const formatoEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+const emailValido = formatoEmail.test(email.value);
+if (!emailValido) {
+    erroEmail.textContent = "Insira um e-mail válido";
+} else {
+    erroEmail.textContent = "";
+}
+
 
 });
