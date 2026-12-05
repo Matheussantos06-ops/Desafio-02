@@ -5,6 +5,10 @@ const erroTelefone = document.getElementById('erro-telefone');
 const email = document.getElementById('email');
 const erroEmail = document.getElementById('erro-email');
 
+const dataNascimento = document.getElementById('date');
+const erroData = document.getElementById('erro-date');
+
+
 formulario.addEventListener("submit", function (evento) {
     evento.preventDefault();
     const telefoneLimpo = telefone.value.replace(/\D/g, "");
@@ -22,6 +26,14 @@ if (!emailValido) {
 } else {
     erroEmail.textContent = "";
 }
+
+const dataDigitada = new Date(dataNascimento.value + "T00:00:00");
+const hoje = new Date();
+if (!dataNascimento.value || dataDigitada > hoje) {
+    erroData.textContent = "Insira uma data de nascimento válida";
+} else {
+    erroData.textContent = "";
+}    
 
 
 });
