@@ -1,0 +1,84 @@
+* { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+}
+
+body {
+  background: #111;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  font-family: 'Oxanium', sans-serif;
+}
+
+.capa {
+  position: relative;
+  overflow: hidden;
+  width: min(100vw, 100vh * 856 / 495);
+  aspect-ratio: 856 / 495;
+  container-type: inline-size;
+  background:
+    radial-gradient(ellipse at 55% 5%, #5a45a0 0%, rgba(90, 69, 160, 0) 55%),
+    radial-gradient(ellipse at 0% 0%, #12124a 0%, rgba(18, 18, 74, 0) 50%),
+    radial-gradient(ellipse at 100% 100%, #20288c 0%, rgba(32, 40, 140, 0) 55%),
+    #4a3d92;
+}
+
+.faixa { 
+    position: absolute; 
+    width: 60%; height: 
+    auto; transform: 
+    rotate(16deg); 
+}
+.faixa-topo-roxa   { left: -22%;  top: -30%; }
+.faixa-topo-branca { left: -30%;  top: -19%; }
+.faixa-base-roxa   { left: 57%;   top: 47%; }
+.faixa-base-branca { left: 65%;   top: 55%; }
+
+.lema { 
+    position: absolute; 
+    left: 69%; 
+    top: 12%; 
+    width: 20.5%; 
+}
+.selo { 
+    position: absolute; 
+    left: 10%; 
+    top: 60.5%; 
+    width: 14.6%; 
+}
+
+.centro {
+  position: absolute; 
+  inset: 0;
+  display: flex; 
+  flex-direction: column;
+  align-items: center; 
+  justify-content: center;
+  gap: 3.6cqw;
+  padding-top: 2cqw;
+}
+
+.logo { 
+    width: 37%; 
+    height: auto; 
+}
+
+.botao {
+  color: #fff;
+  background: #2135a6;
+  font-weight: 500;
+  font-size: 2.4cqw;
+  padding: 1cqw 3cqw;
+  text-decoration: none;
+  letter-spacing: .02em;
+  clip-path: polygon(7% 0, 93% 0, 100% 28%, 100% 72%, 93% 100%, 7% 100%, 0 72%, 0 28%);
+  transition: background .2s, transform .2s;
+}
+
+.botao:hover, .botao:focus-visible { 
+    background: #e8541a; 
+    transform: scale(1.04); 
+    outline: none; 
+}
