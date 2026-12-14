@@ -15,7 +15,7 @@ As funcionalidades presentes neste site incluem as seguintes coisas:
 Para a criação deste site, foram utilizados as seguintes ferramentas:
 
 - **HTML5** (Estruturação e classes de validação)
-- 
+  
 - **CSS3** (estilização do site e ilustração de estados de erro)
-- 
+  
 - **JavaScript** (Estruturas de validação interativa no site)
